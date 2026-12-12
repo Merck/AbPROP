@@ -26,7 +26,7 @@ blessed==1.20.0
 blinker==1.5
 bokeh==2.4.3
 botocore==1.27.59
-bracex==2.3.post1
+bracex==3.0
 brotlipy @ file:///home/conda/feedstock_root/build_artifacts/brotlipy_1648854167867/work
 cachetools==5.3.0
 cffi @ file:///home/conda/feedstock_root/build_artifacts/cffi_1666183766317/work
